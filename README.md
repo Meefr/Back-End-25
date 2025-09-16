@@ -18,7 +18,7 @@
 - [Session 1](./extra-sessions/Session%201)
 - [Session 2](./extra-sessions/Session%202)
 
-<img src="https://i.ibb.co/tPZScNV8/images.jpg" alt="OSC-FREE-PALESTINE" width="300px" height="300px">
+<img src="https://i.ibb.co/jZ3rXwq5/68747470733a2f2f692e6962622e636f2f74505a53634e56382f696d616765732e6a7067.png" alt="OSC-FREE-PALESTINE" width="300px" height="300px">
 
 #### created by meefr [Linkedin](https://www.linkedin.com/in/mohamedelramah/)
 
